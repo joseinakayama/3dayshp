@@ -1,0 +1,7 @@
+{
+  "printWidth": 520,
+  "tabWidth": 2,
+  "useTabs": false,
+  "singleAttributePerLine": false,
+  "htmlWhitespaceSensitivity": "ignore"
+}
